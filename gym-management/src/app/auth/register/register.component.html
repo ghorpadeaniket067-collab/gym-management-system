@@ -1,0 +1,19 @@
+<div class="page-card">
+
+  <h2>Register</h2>
+
+  <input placeholder="First Name" [(ngModel)]="user.firstName">
+  <input placeholder="Last Name" [(ngModel)]="user.lastName">
+  <input placeholder="Email" [(ngModel)]="user.email">
+  <input type="password" placeholder="Password" [(ngModel)]="user.password">
+  <input placeholder="Contact" [(ngModel)]="user.contact">
+
+  <button (click)="register()">Register</button>
+
+  <!-- MESSAGE -->
+  <p *ngIf="message"
+     [style.color]="success ? 'green' : 'red'">
+    {{ message }}
+  </p>
+
+</div>

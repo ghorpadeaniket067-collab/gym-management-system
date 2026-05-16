@@ -1,0 +1,36 @@
+<div class="page-card">
+
+  <h2>Members</h2>
+
+  <ul>
+    <li *ngFor="let m of members">
+
+      <b>{{ m.name }}</b><br>
+      Contact: {{ m.contact }}<br>
+      Email: {{ m.email }}<br>
+      Address: {{ m.address }}<br>
+
+      <hr>
+
+      Plan: {{ m.plan }}<br>
+      Amount: ₹{{ m.finalAmount }}<br>
+
+      Payment:
+      <span style="color:green; font-weight:bold">
+        PAID – {{ m.paymentMode }}
+      </span>
+
+      <hr>
+
+      Attendance: {{ m.attendance }} days
+
+      <br><br>
+
+      <button (click)="delete(m._id)">Delete</button>
+
+      <hr>
+
+    </li>
+  </ul>
+
+</div>

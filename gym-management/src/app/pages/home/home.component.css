@@ -1,0 +1,108 @@
+.hero {
+  height: 100vh;
+  background: url('/assets/home-bg.jpg') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.65);
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+  width: 90%;
+  max-width: 900px;
+}
+
+.gym-name {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.plans {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.plan-card {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 15px;
+  width: 140px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+
+.btn-group {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.signin-btn {
+  padding: 12px 40px;
+  font-size: 16px;
+  background: #fbc02d;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.signin-btn:hover {
+  background: #f9a825;
+}
+
+.join-btn {
+  padding: 12px 40px;
+  font-size: 16px;
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.join-btn:hover {
+  background: white;
+  color: black;
+}
+
+
+@media (max-width: 768px) {
+
+  .gym-name {
+    font-size: 28px;
+  }
+
+  .tagline {
+    font-size: 15px;
+  }
+
+  .plan-card {
+    width: 120px;
+    font-size: 14px;
+  }
+
+  .signin-btn,
+  .join-btn {
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .overlay {
+    padding: 25px;
+  }
+} 

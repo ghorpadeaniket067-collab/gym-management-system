@@ -1,0 +1,23 @@
+ <div class="page-card">
+
+  <h2>Attendance</h2>
+
+  <ul>
+    <li *ngFor="let m of members">
+
+      <b>{{ m.name }}</b><br>
+      Attendance: {{ m.attendance }}
+
+      <br><br>
+
+      <button (click)="markPresent(m)">
+        Mark Present
+      </button>
+
+      <hr>
+
+    </li>
+  </ul>
+
+</div>
+

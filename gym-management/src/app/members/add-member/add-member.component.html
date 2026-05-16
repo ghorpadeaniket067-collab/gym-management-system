@@ -1,0 +1,41 @@
+<div class="page-card">
+
+  <h2>Add Member</h2>
+
+  <input placeholder="Name" [(ngModel)]="member.name">
+  <input placeholder="Email" [(ngModel)]="member.email">
+  <input placeholder="Contact" [(ngModel)]="member.contact">
+  <input placeholder="Address" [(ngModel)]="member.address">
+
+  <select [(ngModel)]="member.plan" (change)="selectPlan()">
+    <option value="monthly">Monthly</option>
+    <option value="three">3 Months</option>
+    <option value="six">6 Months</option>
+    <option value="yearly">Yearly</option>
+  </select>
+
+  <p>Amount: ₹{{member.amount}}</p>
+  <p>Discount: {{member.discount}}%</p>
+  <h3>Final: ₹{{member.finalAmount}}</h3>
+
+  <hr>
+
+  <h4>Payment Mode</h4>
+
+  <label>
+    <input type="radio" name="payment" value="ONLINE"
+           [(ngModel)]="member.paymentMode">
+    Paid Online
+  </label>
+
+  <label>
+    <input type="radio" name="payment" value="CASH"
+           [(ngModel)]="member.paymentMode">
+    Paid Cash
+  </label>
+
+  <br><br>
+
+  <button (click)="add()">Add Member</button>
+
+</div> 

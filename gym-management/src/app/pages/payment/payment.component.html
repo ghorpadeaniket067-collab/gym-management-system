@@ -1,0 +1,23 @@
+
+<div class="page-card">
+
+  <h2>Payment</h2>
+
+  <ul>
+    <li *ngFor="let m of members">
+
+      <b>{{ m.name }}</b><br>
+      Plan: {{ m.plan }}<br>
+      Amount: ₹{{ m.finalAmount }}<br>
+
+      Status:
+      <span style="color:green; font-weight:bold">
+        PAID – {{ m.paymentMode }}
+      </span>
+
+      <hr>
+
+    </li>
+  </ul>
+
+</div>
