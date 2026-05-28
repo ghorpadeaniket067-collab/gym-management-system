@@ -6,8 +6,7 @@ import { HttpClient } from '@angular/common/http';
 })
 export class MemberService {
 
-  api = 'http://localhost:3000/members';
-
+api = 'https://gym-management-system-39g5.onrender.com/members';
   constructor(private http: HttpClient) {}
 
   getMembers() {
